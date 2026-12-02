@@ -1,0 +1,8 @@
+{
+  "name": "videos-mods",
+  "description": "Mods de Claude Code de este repositorio",
+  "owner": { "name": "andresfelipemorenocortes-arch" },
+  "plugins": [
+    { "name": "haiku-router", "source": "./plugins/haiku-router", "description": "Manda las tareas fáciles a Haiku" }
+  ]
+}
