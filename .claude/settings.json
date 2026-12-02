@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "videos-mods": {
+      "source": { "source": "github", "repo": "andresfelipemorenocortes-arch/videos" }
+    }
+  },
+  "enabledPlugins": {
+    "haiku-router@videos-mods": true
+  }
+}
